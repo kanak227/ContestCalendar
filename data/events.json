@@ -34,5 +34,13 @@
     "cc_START269": {
         "event_id": "4bd1cd666ec4f95c9ce5789fbde36140",
         "end": "2026-12-16T22:00:00+05:30"
+    },
+    "cc_DSAMONDAY033": {
+        "event_id": "cb297c9d5b64cd224637a6935182a704",
+        "end": "2026-12-14T22:00:00+05:30"
+    },
+    "ac_future-contest-2027-final-open": {
+        "event_id": "bd6e2842edca23b256c816cf79148919",
+        "end": "2026-12-12T13:00:00+05:30"
     }
 }
