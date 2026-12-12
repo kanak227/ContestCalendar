@@ -3,17 +3,9 @@
         "event_id": "7c97f9effc43a4e9c1e551493197c730",
         "end": "2026-12-22T16:30:00+05:30"
     },
-    "cf_2295": {
-        "event_id": "c6f819f06363ccb0e56858c2f1c842dd",
-        "end": "2026-12-11T22:20:00+05:30"
-    },
     "lc_weekly-contest-532": {
         "event_id": "2432fed8a2780683b64e47de0c0db75e",
         "end": "2026-12-13T09:30:00+05:30"
-    },
-    "ac_abc488": {
-        "event_id": "2c2e1637bc4e740c416b4308ffae99a9",
-        "end": "2026-12-12T19:10:00+05:30"
     },
     "cf_2296": {
         "event_id": "b18d4d9b60e9bd21834fad2dda6d775f",
@@ -38,9 +30,5 @@
     "cc_DSAMONDAY033": {
         "event_id": "cb297c9d5b64cd224637a6935182a704",
         "end": "2026-12-14T22:00:00+05:30"
-    },
-    "ac_future-contest-2027-final-open": {
-        "event_id": "bd6e2842edca23b256c816cf79148919",
-        "end": "2026-12-12T13:00:00+05:30"
     }
 }
