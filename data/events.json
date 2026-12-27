@@ -1,20 +1,4 @@
 {
-    "cf_2300": {
-        "event_id": "d7ff1fcaa06cd8dd4d7edf39d7767736",
-        "end": "2026-12-26T22:05:00+05:30"
-    },
-    "lc_weekly-contest-534": {
-        "event_id": "5bfcc6b8bc7baa24464a80484c66c496",
-        "end": "2026-12-27T09:30:00+05:30"
-    },
-    "ac_ahc076": {
-        "event_id": "16e6a0ffdd03f1162564462793444637",
-        "end": "2026-12-26T15:30:00+05:30"
-    },
-    "ac_abc490": {
-        "event_id": "d6a99a744e529c9aedc5daa404edb7d4",
-        "end": "2026-12-26T19:10:00+05:30"
-    },
     "ac_agc081": {
         "event_id": "787918a7e00b792369ce847a2be9b80c",
         "end": "2026-12-27T20:30:00+05:30"
@@ -30,5 +14,17 @@
     "cc_DSAMONDAY035": {
         "event_id": "39e211f163b383b569b7537f49c63db7",
         "end": "2026-12-28T22:00:00+05:30"
+    },
+    "lc_biweekly-contest-199": {
+        "event_id": "0da212260cea20f8ff5cc6d9b14ddcd3",
+        "end": "2027-01-02T21:30:00+05:30"
+    },
+    "lc_weekly-contest-535": {
+        "event_id": "dbff2a166b5b04dcf9601333095f7458",
+        "end": "2027-01-03T09:30:00+05:30"
+    },
+    "ac_abc491": {
+        "event_id": "632aaa6c97d9d8cbc57b240d48c42194",
+        "end": "2027-01-02T19:10:00+05:30"
     }
 }
