@@ -1,8 +1,4 @@
 {
-    "cc_START271": {
-        "event_id": "1021f522cc7a78f588f8f9b47ba37cea",
-        "end": "2026-12-30T22:00:00+05:30"
-    },
     "lc_biweekly-contest-199": {
         "event_id": "0da212260cea20f8ff5cc6d9b14ddcd3",
         "end": "2027-01-02T21:30:00+05:30"
@@ -18,5 +14,9 @@
     "cf_2306": {
         "event_id": "27b5f451d2d058f976a5ec65dab04818",
         "end": "2027-01-05T23:05:00+05:30"
+    },
+    "cc_START272": {
+        "event_id": "3fc945da7ebecda7801d7472a3b136fd",
+        "end": "2027-01-06T22:00:00+05:30"
     }
 }
